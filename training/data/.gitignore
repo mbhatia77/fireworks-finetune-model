@@ -1,0 +1,7 @@
+cord_v1_train.jsonl
+cord_v1_test.jsonl
+cord_v1_test_predictions.jsonl
+my-receipt.jpeg
+my-receipt2.jpeg
+my_receipt_results.json
+*.tmp

@@ -1,0 +1,8 @@
+{
+  "n": 100,
+  "mean_json_f1": 0.8304565952711245,
+  "exact_leaf_match": 0.33,
+  "valid_json_rate": 1.0,
+  "deployment_id": "cord-v1-eval-5878ac",
+  "model": "accounts/manish-g-bhat-0virlo/models/my-tuned-model"
+}

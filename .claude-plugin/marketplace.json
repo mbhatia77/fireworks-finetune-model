@@ -1,0 +1,14 @@
+{
+  "name": "fw-ai-cookbook",
+  "owner": { "name": "Fireworks AI" },
+  "metadata": {
+    "description": "Fireworks training from coding agents: Training API cookbook workflows."
+  },
+  "plugins": [
+    {
+      "name": "fireworks-training",
+      "source": "./",
+      "description": "Skills for research, configuration, debugging, and migration of Tinker training loops to Fireworks. SFT, DPO, ORPO, and RL on the Training API."
+    }
+  ]
+}
